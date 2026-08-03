@@ -1,0 +1,11 @@
+{
+  "name": "shritesh99",
+  "version": "1.0.0",
+  "description": "<h1 align=\"center\">Hi <img src=\"https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif\" width=\"35px\" />, I'm Shritesh</h1>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
